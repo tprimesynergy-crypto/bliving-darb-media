@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://bliving-darb.primesynergy.ma/sitemap.xml
