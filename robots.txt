@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tprimesynergy-crypto.github.io/bliving-darb-media/sitemap.xml
