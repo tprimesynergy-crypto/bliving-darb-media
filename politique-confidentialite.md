@@ -12,7 +12,7 @@ Ces données servent uniquement à vous recontacter au sujet du projet B LIVING 
 Les équipes commerciales et marketing de Dari's Développement, ainsi que son agence de communication, Prime Synergy Group, qui gère les campagnes et la transmission des demandes. Les formulaires de la page sont enregistrés dans une base de données hébergée dans l'Union européenne (Paris). Vos données ne sont ni vendues, ni cédées à des tiers.
 
 ## Mesure d'audience (pixel Meta)
-Uniquement si vous l'acceptez dans le bandeau prévu à cet effet, la page utilise le pixel Meta pour mesurer l'efficacité de nos annonces (visite de la page, lecture de la vidéo, demande de visite). Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies » en bas de page.
+Uniquement si vous l'acceptez dans le bandeau prévu à cet effet, la page utilise le pixel Meta, sans lui transmettre vos coordonnées, pour mesurer l'efficacité de nos annonces (visite de la page, lecture de la vidéo, demande de visite). Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies » en bas de page.
 
 ## Durée de conservation
 12 mois à compter de votre dernier échange avec nous, puis suppression.

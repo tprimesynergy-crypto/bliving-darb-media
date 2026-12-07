@@ -10,7 +10,8 @@
 <link rel="alternate" hreflang="en" href="https://tprimesynergy-crypto.github.io/bliving-darb-media/?lang=en">
 <link rel="alternate" hreflang="ar" href="https://tprimesynergy-crypto.github.io/bliving-darb-media/?lang=ar">
 <link rel="alternate" hreflang="x-default" href="https://tprimesynergy-crypto.github.io/bliving-darb-media/">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<!-- Indexation fermée tant que Dari's n'a pas validé le contenu : passer à "index, follow, max-image-preview:large" après validation. -->
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#222A56">
 
 <meta name="geo.region" content="MA-06">
@@ -32,9 +33,7 @@
 
 <link rel="icon" href="assets/logo-b-living-indigo.png">
 <link rel="preload" as="image" href="assets/aerienne-1080.webp" type="image/webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/jost-latin-wght-normal.woff2" crossorigin>
 
 <script type="application/ld+json">
 {
@@ -111,6 +110,11 @@
 </script>
 
 <style>
+/* Polices hébergées sur la page : aucune requête vers un service tiers */
+@font-face{font-family:"Jost";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/jost-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Jost";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/jost-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
 :root{
   --indigo:#222A56;      /* couleur du logo B LIVING */
   --indigo-deep:#161B3B;
@@ -511,6 +515,9 @@ footer button{all:unset;cursor:pointer;text-decoration:underline}
             <div class="err" id="e-consentement" aria-live="polite"></div>
           </div>
           <div>
+            <label class="consent"><input type="checkbox" id="accord_marketing" name="accord_marketing"><span data-i18n="consentMkt">J'accepte aussi de recevoir les nouvelles de B LIVING (facultatif).</span></label>
+          </div>
+          <div>
             <button class="btn btn-indigo submit" type="submit" id="submitBtn" data-i18n="ctaVisit">Réserver ma visite</button>
             <p class="status" id="status" role="status" aria-live="polite"></p>
           </div>
@@ -604,7 +611,7 @@ footer button{all:unset;cursor:pointer;text-decoration:underline}
       lFin: "Financing", fin1: "Cash", fin2: "Mortgage", fin3: "Not decided yet",
       lVisit: "Preferred visit", v1: "On site", v2: "By video call", v3: "Call me first",
       lMsg: "Message", optional: "(optional)",
-      consent: "I agree that Dari's Développement and its agency may contact me about B LIVING DARB.", privacy: "Privacy policy",
+      consentMkt: "I would also like to receive news from B LIVING (optional).", consent: "I agree that Dari's Développement and its agency may contact me about B LIVING DARB.", privacy: "Privacy policy",
       doneText: "A B LIVING advisor will call you to arrange your visit.",
       faqTitle: "Frequently asked questions",
       q1: "Where is the residence?", a1: "At N° 320, Azemmour road, Dar Bouazza (Casablanca), about 8 minutes by car from Morocco Mall.",
@@ -647,7 +654,7 @@ footer button{all:unset;cursor:pointer;text-decoration:underline}
       lFin: "التمويل", fin1: "نقداً", fin2: "قرض عقاري", fin3: "لم يُحدَّد بعد",
       lVisit: "نوع الزيارة", v1: "في عين المكان", v2: "عبر الفيديو", v3: "اتصلوا بي أولاً",
       lMsg: "رسالة", optional: "(اختياري)",
-      consent: "أوافق على أن تتصل بي شركة داريس للتنمية ووكالتها بخصوص بي ليفينغ دار بوعزة.", privacy: "سياسة الخصوصية",
+      consentMkt: "أوافق أيضاً على التوصل بأخبار بي ليفينغ (اختياري).", consent: "أوافق على أن تتصل بي شركة داريس للتنمية ووكالتها بخصوص بي ليفينغ دار بوعزة.", privacy: "سياسة الخصوصية",
       doneText: "سيتصل بكم مستشار بي ليفينغ لتحديد موعد زيارتكم.",
       faqTitle: "أسئلة شائعة",
       q1: "أين تقع الإقامة؟", a1: "رقم 320، طريق أزمور، دار بوعزة (الدار البيضاء)، على بعد حوالي 8 دقائق بالسيارة من موروكو مول.",
@@ -774,7 +781,7 @@ footer button{all:unset;cursor:pointer;text-decoration:underline}
       prenom: prenom.slice(0,80), nom: nom.slice(0,80), telephone: tel.slice(0,25),
       projet: val("projet") || null, delai: val("delai") || null, financement: val("financement") || null,
       visite: val("visite") || null, pays: val("pays").slice(0,60) || null, message: val("message").slice(0,600) || null,
-      langue: lang, consentement: true,
+      langue: lang, consentement: true, accord_marketing: document.getElementById("accord_marketing").checked,
       utm_source: attr.utm_source || null, utm_medium: attr.utm_medium || null, utm_campaign: attr.utm_campaign || null,
       utm_content: attr.utm_content || null, fbclid: attr.fbclid || null, event_id: eventId,
       page: (location.origin + location.pathname).slice(0,400)
@@ -787,10 +794,7 @@ footer button{all:unset;cursor:pointer;text-decoration:underline}
       body: JSON.stringify(row)
     }).then(function(r){
       if(!r.ok) throw new Error("HTTP " + r.status);
-      if(consent === "yes" && window.fbq){
-        var ph = digits(tel); if(ph.indexOf("00")===0) ph = ph.slice(2); else if(ph.charAt(0)==="0" && row.pays==="Maroc") ph = "212" + ph.slice(1);
-        window.fbq('init', BL.pixel, { fn: prenom.toLowerCase(), ln: nom.toLowerCase(), ph: ph });
-      }
+      /* Aucune coordonnée du visiteur n'est transmise à Meta : seulement l'événement et son identifiant. */
       track("Lead", { content_name: "Visite B LIVING DARB", content_category: row.projet || "", visite: row.visite || "", pays: row.pays || "" }, eventId);
       document.getElementById("doneTitle").textContent = t("doneTitle").replace("{p}", prenom);
       document.getElementById("formBox").classList.add("is-done");
