@@ -12,5 +12,5 @@
 - Réservation d'une visite : formulaire de la page ci-dessous ou message Instagram @b_living_gb
 
 ## Pages
-- [Page de la résidence et réservation de visite](https://tprimesynergy-crypto.github.io/bliving-darb-media/)
-- [Politique de confidentialité](https://tprimesynergy-crypto.github.io/bliving-darb-media/politique-confidentialite.html)
+- [Page de la résidence et réservation de visite](https://bliving-darb.primesynergy.ma/)
+- [Politique de confidentialité](https://bliving-darb.primesynergy.ma/politique-confidentialite.html)
